@@ -298,6 +298,10 @@ p {
   gap: 1px;
 }
 
+.stats li:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
 .stats li {
   background: var(--card);
   padding: 20px;
@@ -904,6 +908,9 @@ a.chip:hover {
   }
   .stats {
     grid-template-columns: repeat(3, 1fr);
+  }
+  .stats li:last-child:nth-child(odd) {
+    grid-column: auto;
   }
   .deal-first,
   .deal-body > section:last-child {
