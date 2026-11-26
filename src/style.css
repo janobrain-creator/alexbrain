@@ -744,48 +744,6 @@ a.chip:hover {
   font-size: 0.95rem;
 }
 
-.plan {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 12px;
-}
-
-.plan-col {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 22px 20px;
-}
-
-.plan-when {
-  display: inline-block;
-  font-size: 0.75rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  background: var(--text);
-  color: var(--accent-fg);
-  padding: 4px 10px;
-  border-radius: 999px;
-  margin-bottom: 10px;
-}
-
-.plan-col h4 {
-  font-size: 1.1rem;
-  margin-bottom: 12px;
-}
-
-.plan-col ul {
-  margin: 0;
-  padding-left: 18px;
-  font-size: 0.95rem;
-  color: #333;
-}
-
-.plan-col li + li {
-  margin-top: 6px;
-}
-
 
 
 
@@ -796,10 +754,8 @@ a.chip:hover {
   color: #333;
 }
 
-.split {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0 40px;
+.hire {
+  max-width: 760px;
 }
 
 .checks {
@@ -997,9 +953,6 @@ a.chip:hover {
     grid-template-columns: repeat(2, 1fr);
     gap: 28px 36px;
   }
-  .plan {
-    grid-template-columns: repeat(2, 1fr);
-  }
   .why {
     padding: 36px;
   }
@@ -1042,9 +995,6 @@ a.chip:hover {
   }
   .deal-body > section:last-child {
     grid-column: auto;
-  }
-  .split {
-    grid-template-columns: repeat(2, 1fr);
   }
   .about-grid {
     grid-template-columns: 1fr 380px;
