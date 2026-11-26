@@ -1,7 +1,7 @@
 // Sends a push notification (ntfy.sh) when the public site is opened.
 // Open the site once with ?r=me on a device to stop notifications from it.
 const NTFY_TOPIC = 'alexbrain-cv-83540b38';
-const PUBLIC_HOST = 'janobrain-creator.github.io';
+const PUBLIC_HOSTS = ['janobrain-creator.github.io', 'alexbrain.se', 'www.alexbrain.se'];
 
 function deviceLabel(ua) {
   const device = /iPhone/.test(ua) ? 'iPhone'
@@ -33,7 +33,7 @@ async function lookupLocation() {
 }
 
 async function notifyVisit() {
-  if (location.hostname !== PUBLIC_HOST) return;
+  if (!PUBLIC_HOSTS.includes(location.hostname)) return;
   const tag = (new URLSearchParams(location.search).get('r') || '').replace(/[^\w-]/g, '').slice(0, 40);
   if (tag === 'me') localStorage.setItem('cvNoTrack', '1');
   if (localStorage.getItem('cvNoTrack')) return;
