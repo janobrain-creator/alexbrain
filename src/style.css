@@ -81,8 +81,9 @@ p {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: #fff;
-  border-bottom: 1px solid var(--border);
+  background: #111;
+  border-bottom: 1px solid #111;
+  color: #fff;
 }
 
 .topbar-inner {
@@ -124,6 +125,31 @@ p {
 .nav a.active {
   color: var(--text);
   background: var(--surface);
+}
+
+.topbar .nav a {
+  color: #bdbdbd;
+}
+
+.topbar .nav a:hover,
+.topbar .nav a.active {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.topbar .btn-primary {
+  background: #fff;
+  border-color: #fff;
+  color: #111;
+}
+
+.topbar .btn-primary:hover {
+  background: #e4e4e2;
+}
+
+.topbar .btn:focus-visible,
+.topbar .nav a:focus-visible {
+  outline-color: #fff;
 }
 
 /* Buttons */
