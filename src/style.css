@@ -279,7 +279,7 @@ p {
 }
 
 .hero-photo img {
-  aspect-ratio: 496 / 586;
+  aspect-ratio: 415 / 490;
   object-fit: cover;
   width: 100%;
   height: auto;
@@ -828,6 +828,11 @@ a.chip:hover {
 
 .photo-family {
   max-width: 420px;
+}
+
+.photo-portrait {
+  max-width: 280px;
+  margin-top: 32px;
 }
 
 .photo-team {
